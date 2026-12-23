@@ -12,8 +12,15 @@ Software engineer in Beirut, Lebanon. Lead Engineer at [Qwerty](https://notqwert
 
 Mostly React Native, Expo, Next.js, TypeScript, Supabase and PostgreSQL.
 
+## Open source and free tools
+
+- [pg-cron-local-time](https://github.com/Asif-Alam1/pg-cron-local-time): pg_cron schedules that stay at nine when the clocks change. [Try it in the browser](https://asifalam.dev/pg-cron-generator).
+- [The Lab](https://asifalam.dev/lab): cause a double booking, lose a push notification, see why.
+- [Glicko-2 calculator](https://asifalam.dev/glicko-2-calculator): your new rating, worked out.
+
 ## Writing
 
+- [The push that was sent and never arrived](https://asifalam.dev/writing/expo-push-notifications-with-supabase)
 - [Supabase row-level security that holds up in production](https://asifalam.dev/writing/supabase-rls-policies-in-production)
 - [The cron job that said it succeeded](https://asifalam.dev/writing/supabase-cron-jobs-in-production)
 - [The rating that depended on who was listed first](https://asifalam.dev/writing/the-rating-that-depended-on-who-was-listed-first)
