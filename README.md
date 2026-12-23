@@ -1,6 +1,6 @@
 # Asif Alam
 
-Software engineer in Beirut, Lebanon. Lead Engineer at [Qwerty](https://notqwerty.com). I work on mobile apps, websites, dashboards and the databases behind them.
+Software engineer from Bangladesh 🇧🇩, based in Beirut, Lebanon. Lead Engineer at [Qwerty](https://notqwerty.com). I work on mobile apps, websites, dashboards and the databases behind them.
 
 **[asifalam.dev](https://asifalam.dev)** · [Work with me](https://asifalam.dev/work-with-me) · [LinkedIn](https://www.linkedin.com/in/asif-alam-talukder) · [DEV](https://dev.to/asifalam)
 
@@ -22,6 +22,7 @@ Mostly React Native, Expo, Next.js, TypeScript, Supabase and PostgreSQL.
 
 ## Writing
 
+- [The job that kept knocking](https://asifalam.dev/writing/supabase-cron-edge-function-401)
 - [The channel that said it was subscribed](https://asifalam.dev/writing/supabase-realtime-not-working)
 - [Nine in the morning, all year](https://asifalam.dev/writing/pg-cron-time-zones-and-daylight-saving)
 - [The push that was sent and never arrived](https://asifalam.dev/writing/expo-push-notifications-with-supabase)
