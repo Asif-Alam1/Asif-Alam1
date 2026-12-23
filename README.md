@@ -19,6 +19,9 @@ Mostly React Native, Expo, Next.js, TypeScript, Supabase and PostgreSQL.
 - [On call](https://asifalam.dev/sql-game): a SQL game. Six incidents, a real Postgres in your browser, and a dashboard that says all is well.
 - [Postgres exclusion constraint generator](https://asifalam.dev/postgres-exclusion-constraint-generator): name your columns, get the rule that refuses a double booking.
 - [WhatsApp message builder](https://asifalam.dev/whatsapp-message-builder): write a button or list message, preview it, copy the Cloud API JSON.
+- [Supabase RLS tester](https://asifalam.dev/supabase-rls-tester): try your policies as any user, on a real Postgres in your browser.
+- [Supabase RLS policy examples](https://asifalam.dev/supabase-rls-policy-examples): eight policies to copy, each one tested.
+- [WhatsApp webhook payload examples](https://asifalam.dev/whatsapp-webhook-payload-examples): what the Cloud API sends for each message and status, and a reader for yours.
 - [Supabase RLS checker](https://asifalam.dev/supabase-rls-checker): paste your SQL, see what it leaves open. It never leaves your browser.
 - [Padel rating calculator](https://asifalam.dev/padel-rating-calculator): four players, one result, four new ratings.
 - [Glicko-2 calculator](https://asifalam.dev/glicko-2-calculator): your new rating, worked out.
